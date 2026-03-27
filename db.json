@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Premium Stainless Steel Pan",
+      "price": 45.00,
+      "wholesalePrice": 30.00,
+      "category": "cookware",
+      "image": "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?q=80&w=600&auto=format&fit=crop",
+      "type": "both"
+    },
+    {
+      "id": "2",
+      "name": "Chef's Knife 8-inch",
+      "price": 25.00,
+      "wholesalePrice": 15.00,
+      "category": "cutlery",
+      "image": "https://images.unsplash.com/photo-1593444002621-e0ca656708b5?q=80&w=600&auto=format&fit=crop",
+      "type": "both"
+    },
+    {
+      "id": "3",
+      "name": "Bulk Serving Spoons (Pack of 50)",
+      "price": 100.00,
+      "wholesalePrice": 60.00,
+      "category": "serving",
+      "image": "https://images.unsplash.com/photo-1576086851147-91f8c4cb3489?q=80&w=600&auto=format&fit=crop",
+      "type": "wholesale"
+    }
+  ]
+}
